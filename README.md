@@ -1,19 +1,17 @@
 # Victor Hugo Cipriano Antunes
 
-Estudante de Engenharia de Software | Estagiário em TI — Testes, Homologação e Análise de Requisitos
+Estudante de Engenharia de Software (EAD) e profissional de faturamento hospitalar em transição para Análise de Dados e TI. Trabalho com mais de 150 guias/contas por dia e automatizo o que dá: criei um robô em Python que renomeia PDFs escaneados com OCR.
 
-- 💼 Auxiliar de Contas Médicas na Rede D'Or São Luiz
-- 🎓 Engenharia de Software — Universidade Pitágoras Unopar Anhanguera (EAD), previsão de conclusão jul/2030
-- 🎯 Buscando estágio em TI: testes manuais, homologação, levantamento de requisitos, análise de dados e suporte
-- 🛠️ Python (Pandas, NumPy) · SQL · Power BI · Excel · Git · Testes manuais · Homologação
+## Skills
+- **Dados:** Excel avançado, SQL, Power BI, Python (Pandas, NumPy)
+- **Qualidade:** testes manuais, homologação, levantamento de requisitos
+- **Domínio:** faturamento hospitalar, TISS/ANS, ERP
 
-## Projetos
-
-- **Lista de Tarefas** — Aplicação em Python com Tkinter para gerenciar tarefas, com persistência em JSON. https://github.com/VictorAntunes2/lista-de-tarefas
-- **Sistema de Controle de Estoque** — CRUD de produtos em Python 3: cadastro, listagem, busca, atualização de estoque e remoção. https://github.com/VictorAntunes2/Sistema-de-controle-de-estoque.
-- **Cadastro de Usuário** — Plataforma de cadastro de usuários com menu interativo em Python. https://github.com/VictorAntunes2/cadastro_usuario
+## Projetos em destaque
+- [Dashboard de Vendas — Power BI](https://github.com/VictorAntunes2/dashboard-vendas-powerbi) — receita, lucro, regiões e produtos
+- [Análise de Vendas com SQL](https://github.com/VictorAntunes2/analise-vendas-sql) — GROUP BY, CTEs e window functions
+- [Robô Renomear Guias](https://github.com/VictorAntunes2/robo-renomear-guias) — Python, PyMuPDF e Tesseract OCR
 
 ## Contato
-
-- LinkedIn: https://www.linkedin.com/in/victor-antunes-cipriano
+- LinkedIn: [linkedin.com/in/victor-antunes-cipriano](https://www.linkedin.com/in/victor-antunes-cipriano)
 - E-mail: victorantunes17@outlook.com
